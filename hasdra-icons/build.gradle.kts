@@ -6,7 +6,9 @@ plugins {
 android {
     namespace = "app.hasdra.icons"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 2
+        }
     }
 
     defaultConfig {
@@ -44,7 +46,7 @@ publishing {
         register<MavenPublication>("release") {
             groupId = "com.github.hasdra"
             artifactId = "hasdra-icons"
-            version = "1.0.3"
+            version = "1.0.4"
 
             afterEvaluate {
                 from(components["release"])
