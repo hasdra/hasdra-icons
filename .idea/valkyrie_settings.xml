@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Valkyrie.Settings">
+    <option name="iconPackDestination" value="G:\Android\Apps\HasdraIcons\Projects\HasdraIconsProject\hasdra-icons\src\main\java\app\hasdra\icons" />
+    <option name="iconPackName" value="HasdraIcons" />
+    <option name="iconPackPackage" value="app.hasdra.icons" />
+    <option name="mode" value="IconPack" />
+    <option name="packageName" value="app.hasdra.icons" />
+  </component>
+</project>

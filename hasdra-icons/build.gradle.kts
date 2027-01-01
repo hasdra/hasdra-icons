@@ -34,7 +34,9 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
-
+    implementation(libs.androidx.compose.material3)
+    implementation(libs.androidx.compose.ui)
+    implementation(libs.androidx.compose.ui.graphics)
     api(libs.androidx.ui.graphics)
 }
 
@@ -43,7 +45,7 @@ publishing {
         register<MavenPublication>("release") {
             groupId = "com.github.hasdra"
             artifactId = "hasdra-icons"
-            version = "1.0.1"
+            version = "1.0.2"
 
             afterEvaluate {
                 from(components["release"])
