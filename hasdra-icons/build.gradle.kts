@@ -46,7 +46,7 @@ publishing {
         register<MavenPublication>("release") {
             groupId = "com.github.hasdra"
             artifactId = "hasdra-icons"
-            version = "1.5.2"
+            version = "1.5.3"
 
             afterEvaluate {
                 from(components["release"])
